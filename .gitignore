@@ -1,0 +1,28 @@
+# Python cache & bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local config
+.env
+.env.local
+
+# Your requested exclusions
+*.txt
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE & editor junk
+.idea/
+.vscode/
+*.swp
+*.swo
