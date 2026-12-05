@@ -1,3 +1,4 @@
+# Translates monster stat blocks from Arden Vul into blocks that can be imported in the FoundryVTT ARS system
 import sys
 import os
 import re
